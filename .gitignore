@@ -1,0 +1,91 @@
+# =========================================
+# Unity Generated Folders
+# =========================================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+DerivedDataCache/
+
+# =========================================
+# Unity Generated Files
+# =========================================
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Generated metadata
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# =========================================
+# Visual Studio / VSCode / Rider
+# =========================================
+.vs/
+.vscode/
+.idea/
+.consulo/
+
+# Rider
+*.sln.iml
+
+# =========================================
+# Unity Visual Scripting
+# =========================================
+*.vsconfig
+*.visualstatemachine
+*.graph
+
+# =========================================
+# Addressables Generated Content
+# =========================================
+Assets/AddressableAssetsData/*/*.bin*
+
+# =========================================
+# Crash Dumps / Diagnostics
+# =========================================
+sysinfo.txt
+
+# =========================================
+# OS Generated Files
+# =========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================================
+# Recordings / Captures
+# =========================================
+Recordings/
+Captures/
+
+# =========================================
+# Blender / Photoshop Temp
+# =========================================
+*.blend1
+*.blend2
+*.psb
+
+# =========================================
+# KEEP THESE IMPORTANT UNITY FOLDERS
+# =========================================
+!Assets/
+!Packages/
+!ProjectSettings/
